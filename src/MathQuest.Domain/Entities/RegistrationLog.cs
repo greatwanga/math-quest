@@ -16,7 +16,7 @@ public class RegistrationLog : Entity<int>
     public string? UserAgent { get; private set; }
     public string? ReferrerUrl { get; private set; }
     public string? Source { get; private set; }
-    public DateTime AttemptedAt { get; private set; }
+    public DateTimeOffset AttemptedAt { get; private set; }
 
     public static RegistrationLog Success(string userId, string email, string? name, string ip, string? userAgent, string? referrer, string? source)
         => new()
@@ -30,7 +30,7 @@ public class RegistrationLog : Entity<int>
             UserAgent = userAgent,
             ReferrerUrl = referrer,
             Source = source,
-            AttemptedAt = DateTime.UtcNow
+            AttemptedAt = DateTimeOffset.UtcNow
         };
 
     public static RegistrationLog Failure(string email, string? name, RegistrationFailureReason failure, string ip, string? userAgent, string? referrer, string? source)
@@ -45,6 +45,6 @@ public class RegistrationLog : Entity<int>
             UserAgent = userAgent,
             ReferrerUrl = referrer,
             Source = source,
-            AttemptedAt = DateTime.UtcNow
+            AttemptedAt = DateTimeOffset.UtcNow
         };
 }

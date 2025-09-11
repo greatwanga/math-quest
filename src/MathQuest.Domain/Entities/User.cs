@@ -9,7 +9,7 @@ public class User : AuditableEntity<string>
     public string Email { get; private set; } = string.Empty;
     public string? Name { get; private set; }
     public bool IsActive { get; private set; } = true;
-    public DateTime? EmailConfirmedAt { get; private set; }
+    public DateTimeOffset? EmailConfirmedAt { get; private set; }
 
     public static User Create(string id, string email, string? name = null)
     {
@@ -18,7 +18,7 @@ public class User : AuditableEntity<string>
             Id = id,
             Email = email,
             Name = name,
-            CreatedAt = DateTime.UtcNow,
+            CreatedAt = DateTimeOffset.UtcNow,
             IsActive = true
         };
     }
@@ -27,7 +27,7 @@ public class User : AuditableEntity<string>
     {
         if (EmailConfirmedAt is null)
         {
-            EmailConfirmedAt = DateTime.UtcNow;
+            EmailConfirmedAt = DateTimeOffset.UtcNow;
             Touch();
         }
     }

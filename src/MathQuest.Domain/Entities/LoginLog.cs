@@ -13,7 +13,7 @@ public class LoginLog : Entity<int>
     public LoginFailureReason? FailureReason { get; private set; }
     public string IpAddress { get; private set; } = string.Empty;
     public string? UserAgent { get; private set; }
-    public DateTime AttemptedAt { get; private set; }
+    public DateTimeOffset AttemptedAt { get; private set; }
 
     public static LoginLog Success(string userId, string email, string ip, string? userAgent)
         => new()
@@ -24,7 +24,7 @@ public class LoginLog : Entity<int>
             FailureReason = null,
             IpAddress = ip,
             UserAgent = userAgent,
-            AttemptedAt = DateTime.UtcNow
+            AttemptedAt = DateTimeOffset.UtcNow
         };
 
     public static LoginLog Failure(string userId, string email, LoginFailureReason failure, string ip, string? userAgent)
@@ -36,6 +36,6 @@ public class LoginLog : Entity<int>
             FailureReason = failure,
             IpAddress = ip,
             UserAgent = userAgent,
-            AttemptedAt = DateTime.UtcNow
+            AttemptedAt = DateTimeOffset.UtcNow
         };
 }
