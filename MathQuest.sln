@@ -1,11 +1,19 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.14.36414.22 d17.14
+VisualStudioVersion = 17.14.36414.22
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MathQuestMain", "MathQuestMain\MathQuestMain.csproj", "{B70EB782-657C-4FD8-A54B-C3871BADFA6B}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MathQuest.Domain", "src\MathQuest.Domain\MathQuest.Domain.csproj", "{F638D74F-3A36-4268-9B44-4BF978180623}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MathQuestTool", "MathQuestTool\MathQuestTool.csproj", "{4B7F46EE-BDC5-4963-BBD5-C6193A73443E}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MathQuest.Application", "src\MathQuest.Application\MathQuest.Application.csproj", "{6E8D4136-86D0-4E18-944C-4CB695C091A0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MathQuest.Infrastructure", "src\MathQuest.Infrastructure\MathQuest.Infrastructure.csproj", "{C8558527-1CBA-4897-8CDB-89826B4641FD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MathQuest.Web", "src\MathQuest.Web\MathQuest.Web.csproj", "{38090F62-74A6-4203-A927-B35B129C9B27}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MathQuest.Tool", "src\MathQuest.Tool\MathQuest.Tool.csproj", "{E20993D8-2A72-443F-86B7-ECAF83F6DCA3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MathQuest.Tests", "src\MathQuest.Tests\MathQuest.Tests.csproj", "{98E5DEFD-7957-4BD4-B5B0-2619AAC2A610}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -13,14 +21,30 @@ Global
 		Release|Any CPU = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
-		{B70EB782-657C-4FD8-A54B-C3871BADFA6B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{B70EB782-657C-4FD8-A54B-C3871BADFA6B}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{B70EB782-657C-4FD8-A54B-C3871BADFA6B}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{B70EB782-657C-4FD8-A54B-C3871BADFA6B}.Release|Any CPU.Build.0 = Release|Any CPU
-		{4B7F46EE-BDC5-4963-BBD5-C6193A73443E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{4B7F46EE-BDC5-4963-BBD5-C6193A73443E}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{4B7F46EE-BDC5-4963-BBD5-C6193A73443E}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{4B7F46EE-BDC5-4963-BBD5-C6193A73443E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F638D74F-3A36-4268-9B44-4BF978180623}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F638D74F-3A36-4268-9B44-4BF978180623}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F638D74F-3A36-4268-9B44-4BF978180623}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F638D74F-3A36-4268-9B44-4BF978180623}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6E8D4136-86D0-4E18-944C-4CB695C091A0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6E8D4136-86D0-4E18-944C-4CB695C091A0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6E8D4136-86D0-4E18-944C-4CB695C091A0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6E8D4136-86D0-4E18-944C-4CB695C091A0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C8558527-1CBA-4897-8CDB-89826B4641FD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C8558527-1CBA-4897-8CDB-89826B4641FD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C8558527-1CBA-4897-8CDB-89826B4641FD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C8558527-1CBA-4897-8CDB-89826B4641FD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{38090F62-74A6-4203-A927-B35B129C9B27}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{38090F62-74A6-4203-A927-B35B129C9B27}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{38090F62-74A6-4203-A927-B35B129C9B27}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{38090F62-74A6-4203-A927-B35B129C9B27}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E20993D8-2A72-443F-86B7-ECAF83F6DCA3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E20993D8-2A72-443F-86B7-ECAF83F6DCA3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E20993D8-2A72-443F-86B7-ECAF83F6DCA3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E20993D8-2A72-443F-86B7-ECAF83F6DCA3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{98E5DEFD-7957-4BD4-B5B0-2619AAC2A610}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{98E5DEFD-7957-4BD4-B5B0-2619AAC2A610}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{98E5DEFD-7957-4BD4-B5B0-2619AAC2A610}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{98E5DEFD-7957-4BD4-B5B0-2619AAC2A610}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
